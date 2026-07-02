@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDE9FE"/>
+      <stop offset="100%" stop-color="#DDD6FE"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBBF7A"/>
+      <stop offset="100%" stop-color="#E8A05E"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A2810"/>
+      <stop offset="100%" stop-color="#2D1A0E"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <linearGradient id="pants" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1F2937"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="700" rx="20" fill="url(#bg)"/>
+  <!-- Body -->
+  <ellipse cx="300" cy="180" rx="55" ry="60" fill="url(#skin)"/>
+  <!-- Hair -->
+  <path d="M245 170 Q245 110 300 105 Q355 110 355 170 Q350 140 340 135 Q300 125 260 135 Q250 140 245 170Z" fill="url(#hair)"/>
+  <path d="M350 155 Q365 180 370 230 Q365 200 350 180Z" fill="url(#hair)"/>
+  <path d="M250 155 Q240 175 235 210 Q238 185 245 170Z" fill="url(#hair)"/>
+  <!-- Eyes -->
+  <ellipse cx="280" cy="175" rx="5" ry="4" fill="#2D1A0E"/>
+  <ellipse cx="320" cy="175" rx="5" ry="4" fill="#2D1A0E"/>
+  <!-- Smile -->
+  <path d="M285 195 Q300 208 315 195" stroke="#C27A4A" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Neck -->
+  <rect x="288" y="235" width="24" height="30" rx="4" fill="url(#skin)"/>
+  <!-- Sport Top -->
+  <path d="M255 265 Q255 255 275 250 L325 250 Q345 255 345 265 L350 340 Q300 355 250 340Z" fill="url(#top)"/>
+  <!-- Arms -->
+  <path d="M255 270 Q220 290 200 350 Q195 365 205 368 Q215 370 220 358 Q235 310 255 290Z" fill="url(#skin)"/>
+  <path d="M345 270 Q370 280 400 260 Q415 250 420 260 Q415 275 395 285 Q365 300 345 295Z" fill="url(#skin)"/>
+  <!-- Waist -->
+  <path d="M265 340 Q300 355 335 340 L330 380 Q300 395 270 380Z" fill="url(#skin)"/>
+  <!-- Leggings -->
+  <path d="M270 378 Q265 430 255 500 Q250 550 240 620 Q240 640 255 640 L275 640 Q278 635 275 620 Q280 550 285 500 Q290 440 295 400Z" fill="url(#pants)"/>
+  <path d="M305 400 Q310 440 315 500 Q320 550 325 620 Q328 635 325 640 L345 640 Q360 640 355 620 Q345 550 340 500 Q335 430 330 378Z" fill="url(#pants)"/>
+  <!-- Shoes -->
+  <ellipse cx="258" cy="648" rx="25" ry="10" fill="#7C3AED"/>
+  <ellipse cx="340" cy="648" rx="25" ry="10" fill="#7C3AED"/>
+  <!-- Dumbbell in right hand -->
+  <rect x="405" y="245" width="35" height="8" rx="4" fill="#9CA3AF"/>
+  <rect x="402" y="240" width="8" height="18" rx="3" fill="#6B7280"/>
+  <rect x="432" y="240" width="8" height="18" rx="3" fill="#6B7280"/>
+</svg>

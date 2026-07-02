@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D1FAE5"/>
+      <stop offset="100%" stop-color="#A7F3D0"/>
+    </linearGradient>
+    <linearGradient id="skin4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBBF7A"/>
+      <stop offset="100%" stop-color="#D4956B"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="400" rx="16" fill="url(#bg4)"/>
+  <ellipse cx="150" cy="130" rx="48" ry="52" fill="url(#skin4)"/>
+  <path d="M102 115 Q105 80 150 75 Q195 80 198 115 Q195 102 185 97 Q150 87 115 97 Q105 102 102 115Z" fill="#1F1408"/>
+  <ellipse cx="133" cy="128" rx="4.5" ry="3.5" fill="#2D1A0E"/>
+  <ellipse cx="167" cy="128" rx="4.5" ry="3.5" fill="#2D1A0E"/>
+  <path d="M140 150 Q150 158 160 150" stroke="#B8804A" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <rect x="139" y="180" width="22" height="25" rx="4" fill="url(#skin4)"/>
+  <path d="M105 205 Q105 198 138 192 L162 192 Q195 198 195 205 L200 300 Q150 320 100 300Z" fill="#7C3AED"/>
+  <path d="M105 215 Q72 240 58 300" stroke="url(#skin4)" stroke-width="26" stroke-linecap="round"/>
+  <path d="M195 215 Q228 240 240 295" stroke="url(#skin4)" stroke-width="26" stroke-linecap="round"/>
+  <path d="M120 300 Q115 340 108 390" stroke="#1F2937" stroke-width="26" stroke-linecap="round"/>
+  <path d="M180 300 Q185 340 192 390" stroke="#1F2937" stroke-width="26" stroke-linecap="round"/>
+  <!-- Dumbbells -->
+  <circle cx="52" cy="308" r="12" fill="#9CA3AF"/>
+  <circle cx="246" cy="302" r="12" fill="#9CA3AF"/>
+</svg>

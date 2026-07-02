@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 540" fill="none">
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F9FAFB"/>
+      <stop offset="100%" stop-color="#F3F4F6"/>
+    </linearGradient>
+  </defs>
+  <!-- Phone body -->
+  <rect x="10" y="10" width="260" height="520" rx="36" fill="#1F2937" stroke="#374151" stroke-width="2"/>
+  <!-- Screen -->
+  <rect x="22" y="50" width="236" height="440" rx="4" fill="url(#screen)"/>
+  <!-- Status bar -->
+  <rect x="22" y="50" width="236" height="30" fill="#7C3AED" rx="4"/>
+  <text x="140" y="70" text-anchor="middle" fill="white" font-size="12" font-family="Inter,sans-serif" font-weight="600">FitStudio</text>
+  <!-- Calendar section -->
+  <rect x="32" y="90" width="216" height="28" rx="6" fill="white"/>
+  <text x="42" y="108" fill="#7C3AED" font-size="10" font-family="Inter,sans-serif" font-weight="600">Май</text>
+  <!-- Day circles -->
+  <circle cx="70" cy="104" r="12" fill="#EDE9FE"/>
+  <text x="70" y="108" text-anchor="middle" fill="#7C3AED" font-size="8" font-family="Inter,sans-serif">8</text>
+  <circle cx="100" cy="104" r="12" fill="#EDE9FE"/>
+  <text x="100" y="108" text-anchor="middle" fill="#7C3AED" font-size="8" font-family="Inter,sans-serif">9</text>
+  <circle cx="130" cy="104" r="12" fill="#7C3AED"/>
+  <text x="130" y="108" text-anchor="middle" fill="white" font-size="8" font-family="Inter,sans-serif" font-weight="700">10</text>
+  <circle cx="160" cy="104" r="12" fill="#EDE9FE"/>
+  <text x="160" y="108" text-anchor="middle" fill="#7C3AED" font-size="8" font-family="Inter,sans-serif">11</text>
+  <circle cx="190" cy="104" r="12" fill="#EDE9FE"/>
+  <text x="190" y="108" text-anchor="middle" fill="#7C3AED" font-size="8" font-family="Inter,sans-serif">12</text>
+  <circle cx="220" cy="104" r="12" fill="#EDE9FE"/>
+  <text x="220" y="108" text-anchor="middle" fill="#7C3AED" font-size="8" font-family="Inter,sans-serif">13</text>
+  <!-- Schedule cards -->
+  <rect x="32" y="128" width="216" height="55" rx="10" fill="white" stroke="#E5E7EB" stroke-width="1"/>
+  <circle cx="56" cy="148" r="14" fill="#EDE9FE"/>
+  <text x="56" y="152" text-anchor="middle" fill="#7C3AED" font-size="14">🧘</text>
+  <text x="80" y="146" fill="#1F2937" font-size="11" font-family="Inter,sans-serif" font-weight="600">Йога</text>
+  <text x="80" y="160" fill="#9CA3AF" font-size="9" font-family="Inter,sans-serif">09:00 – 10:00</text>
+  <text x="80" y="174" fill="#9CA3AF" font-size="9" font-family="Inter,sans-serif">Зал 1</text>
+  <rect x="32" y="192" width="216" height="55" rx="10" fill="white" stroke="#E5E7EB" stroke-width="1"/>
+  <circle cx="56" cy="212" r="14" fill="#FCE7F3"/>
+  <text x="56" y="216" text-anchor="middle" fill="#EC4899" font-size="14">💪</text>
+  <text x="80" y="210" fill="#1F2937" font-size="11" font-family="Inter,sans-serif" font-weight="600">Пилатес</text>
+  <text x="80" y="224" fill="#9CA3AF" font-size="9" font-family="Inter,sans-serif">10:30 – 11:30</text>
+  <text x="80" y="238" fill="#9CA3AF" font-size="9" font-family="Inter,sans-serif">Зал 2</text>
+  <rect x="32" y="256" width="216" height="55" rx="10" fill="white" stroke="#E5E7EB" stroke-width="1"/>
+  <circle cx="56" cy="276" r="14" fill="#DBEAFE"/>
+  <text x="56" y="280" text-anchor="middle" fill="#3B82F6" font-size="14">🏋️</text>
+  <text x="80" y="274" fill="#1F2937" font-size="11" font-family="Inter,sans-serif" font-weight="600">Функциональный</text>
+  <text x="80" y="288" fill="#9CA3AF" font-size="9" font-family="Inter,sans-serif">12:00 – 13:00</text>
+  <text x="80" y="302" fill="#9CA3AF" font-size="9" font-family="Inter,sans-serif">Зал 1</text>
+  <!-- Bottom nav -->
+  <rect x="22" y="450" width="236" height="40" rx="4" fill="white" stroke="#E5E7EB" stroke-width="1"/>
+  <circle cx="65" cy="470" r="10" fill="#EDE9FE"/>
+  <circle cx="115" cy="470" r="10" fill="#EDE9FE"/>
+  <circle cx="165" cy="470" r="10" fill="#7C3AED"/>
+  <circle cx="215" cy="470" r="10" fill="#EDE9FE"/>
+  <!-- Camera notch -->
+  <rect x="110" y="20" width="60" height="22" rx="11" fill="#111827"/>
+</svg>
